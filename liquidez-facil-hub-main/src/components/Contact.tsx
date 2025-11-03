@@ -59,7 +59,7 @@ Un saludo,`;
 
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Contact Form */}
-            <div className="animate-fade-up">
+            {/* <div className="animate-fade-up">
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
                   <Label htmlFor="name" className="font-inter">
@@ -145,8 +145,16 @@ Un saludo,`;
                   contacto profesional.
                 </p>
               </form>
-            </div>
-
+            </div> */}
+<div className="bg-accent/5 rounded-xl p-6 border border-accent/20">
+                <h4 className="font-poppins text-lg font-semibold text-primary mb-3">
+                  Disponibilidad
+                </h4>
+                <p className="font-inter text-sm text-muted-foreground">
+                  Respondo en <strong className="text-foreground">menos de 24h</strong> para
+                  valoraciones iniciales y diagnósticos rápidos.
+                </p>
+              </div>
             {/* Contact Info */}
             <div className="animate-fade-up space-y-8" style={{ animationDelay: "0.1s" }}>
               <div className="bg-card rounded-xl p-8 shadow-md border border-border">
@@ -215,15 +223,7 @@ Un saludo,`;
                 </div>
               </div>
 
-              <div className="bg-accent/5 rounded-xl p-6 border border-accent/20">
-                <h4 className="font-poppins text-lg font-semibold text-primary mb-3">
-                  Disponibilidad
-                </h4>
-                <p className="font-inter text-sm text-muted-foreground">
-                  Respondo en <strong className="text-foreground">menos de 24h</strong> para
-                  valoraciones iniciales y diagnósticos rápidos.
-                </p>
-              </div>
+              
             </div>
           </div>
         </div>
